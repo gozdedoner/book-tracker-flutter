@@ -1,16 +1,33 @@
-# book_tracker_flutter
 
-A new Flutter project.
+---
 
-## Getting Started
+## 📱 Uygulama Akışı
 
-This project is a starting point for a Flutter application.
+1. Ana ekranda kitap listesi görüntülenir
+2. Kitaba tıklanarak **okundu / okunmadı** durumu değiştirilir
+3. Kitap sağa kaydırılarak silinir
+4. "+" butonu ile yeni kitap eklenir
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+## 🎯 Eğitim Kazanımları
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+Bu proje ile:
+- Flutter widget mantığı
+- State yönetimi
+- Listeleme ve kullanıcı etkileşimi
+- Basit UI tasarımı
+- Proje klasörleme alışkanlığı
+
+konularında pratik yapılmıştır.
+
+---
+
+
+
+---
+
+## 👩‍💻 Geliştirici
+
+**Gözde Döner**  
+Flutter Eğitim Projesi
